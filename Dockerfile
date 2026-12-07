@@ -6,8 +6,8 @@
 # Official TrueNAS MCP server (https://github.com/truenas/truenas-mcp). Upstream
 # tags can be moved, so the build also checks the tag still points to this commit.
 # renovate: datasource=github-tags depName=truenas/truenas-mcp
-ARG TRUENAS_MCP_VERSION=v0.0.7
-ARG TRUENAS_MCP_COMMIT=e5a2d27fe61006847f1e2715d6349cedef0089df
+ARG TRUENAS_MCP_VERSION=v0.0.8
+ARG TRUENAS_MCP_COMMIT=1d54c735c3dce634490cf14f6ad3712b0a0d1720
 
 # ttyd static binary. On a version bump, copy both checksums from the
 # release's SHA256SUMS; the build fails until they match.
