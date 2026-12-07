@@ -19,7 +19,7 @@ ARG TTYD_SHA256_ARM64=b38acadd89d1d396a0f5649aa52c539edbad07f4bc7348b27b4f4b7219
 # ---------------------------------------------------------------------------
 # Stage 1: build truenas-mcp from source (no prebuilt binaries are published)
 # ---------------------------------------------------------------------------
-FROM golang:1@sha256:5f1b98fa02fe396ebce2a0227a0e08309e11792915b9dd2e1f71053d7e7e6666 AS mcp-build
+FROM golang:1@sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5 AS mcp-build
 ARG TRUENAS_MCP_VERSION
 ARG TRUENAS_MCP_COMMIT
 # go.mod may require a newer Go than the image ships; let Go fetch it.
